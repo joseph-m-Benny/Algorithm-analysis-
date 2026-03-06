@@ -1,0 +1,6 @@
+a = 4
+b = 2
+f(n) = n^1
+log_b(a) = 2.0
+Master Theorem Case: Case 1
+Final Complexity: Theta(n^2.0)
